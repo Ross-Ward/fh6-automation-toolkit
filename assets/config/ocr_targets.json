@@ -1,0 +1,67 @@
+{
+    "menu_anchor": {
+        "zh": ["collection"],
+        "en": ["collection"]
+    },
+    "exit_btn": {
+        "zh": ["exit", "back"],
+        "en": ["exit", "back"]
+    },
+    "exit_event": {
+        "zh": ["exit event"],
+        "en": ["exit event"]
+    },
+    "eventlab": ["eventlab"],
+    "play_event": {
+        "zh": ["play event", "play events"],
+        "en": ["play event", "play events"]
+    },
+    "view_event_info": {
+        "zh": ["view event info"],
+        "en": ["view event info"]
+    },
+    "start_event": {
+        "zh": ["start event", "start race"],
+        "en": ["start event", "start race"]
+    },
+    "restart": {
+        "zh": ["restart"],
+        "en": ["restart"]
+    },
+    "buy_new_and_used": {
+        "zh": ["buy new", "used cars"],
+        "en": ["buy new", "used cars"]
+    },
+    "buy_and_sell": {
+        "zh": ["buy & sell", "buy and sell"],
+        "en": ["buy & sell", "buy and sell"]
+    },
+    "choose_car": {
+        "zh": ["choose car"],
+        "en": ["choose car"]
+    },
+    "car_mastery": {
+        "zh": ["car mastery"],
+        "en": ["car mastery"]
+    },
+    "upgrades_and_tuning": {
+        "zh": ["upgrades & tuning", "upgrades and tuning"],
+        "en": ["upgrades & tuning", "upgrades and tuning"]
+    },
+    "not_enough_sp": {
+        "zh": ["not enough", "perk"],
+        "en": ["not enough", "perk"]
+    },
+    "get_in_car": {
+        "zh": ["get in car", "drive"],
+        "en": ["get in car", "drive"]
+    },
+    "continue_btn": {
+        "zh": ["continue"],
+        "en": ["continue"]
+    },
+    "dont_show_again": {
+        "zh": ["don't show this again", "dont show"],
+        "en": ["don't show this again", "dont show"]
+    }
+}

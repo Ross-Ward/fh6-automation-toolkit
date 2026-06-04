@@ -1,0 +1,33 @@
+# ========================
+# 1. Exclude all Python source code
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+
+
+# ========================
+# 2. Exclude local config files and logs
+# ========================
+bot_config.json
+bot_log.txt
+*.ahk
+
+# ========================
+# 3. Exclude build artifacts and temp files
+# ========================
+build/
+obf_temp/
+*.spec
+dist/
+cache/
+other/
+oldversion/
+bk/
+
+# ========================
+# 4. Files intentionally tracked by Git
+# ========================
+# Keep:
+# - images/ folder (external templates)
+# - version.json (update manifest)
